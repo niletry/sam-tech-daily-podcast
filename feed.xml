@@ -2,13 +2,13 @@
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
 <title>sam 的科技早报</title>
-<link>https://niletry.github.io/sam-tech-daily-podcast/</link>
-<atom:link href="https://niletry.github.io/sam-tech-daily-podcast/feed.xml" rel="self" type="application/rss+xml"/>
+<link>https://podcast.easyopen.work/</link>
+<atom:link href="https://podcast.easyopen.work/feed.xml" rel="self" type="application/rss+xml"/>
 <description>每天早上 8 点，AI、智能体、芯片与中国科技动态，为 sam 的独立开发精选。AI Generated</description>
 <language>zh-CN</language>
 <itunes:author>sam</itunes:author>
 <itunes:owner><itunes:name>sam</itunes:name><itunes:email>nile.black@gmail.com</itunes:email></itunes:owner>
-<itunes:image href="https://niletry.github.io/sam-tech-daily-podcast/cover.jpg"/>
+<itunes:image href="https://podcast.easyopen.work/cover.jpg"/>
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <itunes:type>episodic</itunes:type>
@@ -16,7 +16,7 @@
 <title>每日科技新闻：当智能体开始装软件，信任成了最贵的算力</title>
 <description>Muse 和 Alex 聊2026年12月28日的科技新闻：PyMilvus 与 AdalFlow 供应链投毒、仿冒智能体技能、英伟达收购 Hugging Face 的反垄断审查、Gemini 密码分析防护、HBM4E 与出口管制、华为昇腾出货。AI Generated</description>
 <pubDate>Mon, 28 Dec 2026 00:14:00 GMT</pubDate>
-<enclosure url="https://niletry.github.io/sam-tech-daily-podcast/ep2.mp3" length="7826660" type="audio/mpeg"/>
+<enclosure url="https://podcast.easyopen.work/ep2.mp3" length="7826660" type="audio/mpeg"/>
 <guid isPermaLink="false">sam-tech-daily-2026-12-28</guid>
 <itunes:duration>487</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
@@ -25,7 +25,7 @@
 <title>每日科技新闻：智能体的战场变成规则、成本与安全</title>
 <description>2026年12月27日科技新闻：智能体规则、成本与安全，国内模型与芯片动态。AI Generated</description>
 <pubDate>Sun, 27 Dec 2026 08:18:00 GMT</pubDate>
-<enclosure url="https://niletry.github.io/sam-tech-daily-podcast/ep1.mp3" length="5307620" type="audio/mpeg"/>
+<enclosure url="https://podcast.easyopen.work/ep1.mp3" length="5307620" type="audio/mpeg"/>
 <guid isPermaLink="false">sam-tech-daily-2026-12-27</guid>
 <itunes:duration>330</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
