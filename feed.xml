@@ -13,6 +13,15 @@
 <itunes:explicit>false</itunes:explicit>
 <itunes:type>episodic</itunes:type>
 <item>
+<title>每日科技新闻：智能体进入受控运行时代</title>
+<description>中国人工智能法草案一审、AWS Bedrock 托管 Codex 智能体、Senior SWE-bench 模糊工单评测、Mistral Vibe 沙箱事件、原力灵机 DM1-Flash 开源、Reflection Beam 1.0 量化降本、新加坡芯片服务器案。AI Generated</description>
+<pubDate>Tue, 29 Dec 2026 00:15:00 GMT</pubDate>
+<enclosure url="https://podcast.easyopen.work/ep-2026-12-29.mp3" length="8116580" type="audio/mpeg"/>
+<guid isPermaLink="false">sam-tech-daily-2026-12-29</guid>
+<itunes:duration>505</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
 <title>每日科技新闻：当智能体开始装软件，信任成了最贵的算力</title>
 <description>Muse 和 Alex 聊2026年12月28日的科技新闻：PyMilvus 与 AdalFlow 供应链投毒、仿冒智能体技能、英伟达收购 Hugging Face 的反垄断审查、Gemini 密码分析防护、HBM4E 与出口管制、华为昇腾出货。AI Generated</description>
 <pubDate>Mon, 28 Dec 2026 00:14:00 GMT</pubDate>
