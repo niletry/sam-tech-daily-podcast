@@ -13,6 +13,15 @@
 <itunes:explicit>false</itunes:explicit>
 <itunes:type>episodic</itunes:type>
 <item>
+<title>每日科技新闻：芯片自己造，模型守得住吗</title>
+<description>Muse 和 Alex 聊2026年12月31日的科技新闻：阿里通义千问语音四代与图像三点五、中国电信星辰四点一闪电版开源、华为销售收入预计超一万亿元与上海五百艾浮点算力规划、小米机器人基座模型二代、谷歌双子座四代代码被盗、字节界面智能体满分漏洞，以及微软多模型平台。AI Generated</description>
+<pubDate>Thu, 31 Dec 2026 00:14:50 GMT</pubDate>
+<enclosure url="https://podcast.easyopen.work/ep-2026-12-31.mp3" length="7130852" type="audio/mpeg"/>
+<guid isPermaLink="false">sam-tech-daily-2026-12-31</guid>
+<itunes:duration>444</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
 <title>每日科技新闻：智能体要能被打断，也要能被追问</title>
 <description>Muse 和 Alex 聊2026年12月30日的科技新闻：蚂蚁开源全双工语音模型 LLaDA3.0-Live、Codex Cloud 新增 iPhone 应用实时预览、Anthropic 就 Claude 设备检查道歉、摩尔线程发布 S6000 与十万卡集群方案、中国大模型加速适配华为昇腾，以及三家大厂一年发布七十多个模型的年末盘点。AI Generated</description>
 <pubDate>Wed, 30 Dec 2026 00:14:05 GMT</pubDate>
