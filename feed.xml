@@ -13,6 +13,15 @@
 <itunes:explicit>false</itunes:explicit>
 <itunes:type>episodic</itunes:type>
 <item>
+<title>每日科技新闻：新年第一天，AI 先过规则与账单这一关</title>
+<description>Muse 和 Alex 聊 2027 年 1 月 1 日的科技新闻：美国芯片出口管制写进法律、加州 AI 内容标记规则生效、中国人工智能法草案征求意见、Anthropic 设备检查遭拟议集体诉讼、Gemini Flash 接口价格翻倍、AWS 托管智能体预览，以及腾讯新年信。AI Generated</description>
+<pubDate>Fri, 01 Jan 2027 00:14:13 GMT</pubDate>
+<enclosure url="https://podcast.easyopen.work/ep-2027-01-01.mp3" length="7534052" type="audio/mpeg"/>
+<guid isPermaLink="false">sam-tech-daily-2027-01-01</guid>
+<itunes:duration>469</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
 <title>每日科技新闻：芯片自己造，模型守得住吗</title>
 <description>Muse 和 Alex 聊2026年12月31日的科技新闻：阿里通义千问语音四代与图像三点五、中国电信星辰四点一闪电版开源、华为销售收入预计超一万亿元与上海五百艾浮点算力规划、小米机器人基座模型二代、谷歌双子座四代代码被盗、字节界面智能体满分漏洞，以及微软多模型平台。AI Generated</description>
 <pubDate>Thu, 31 Dec 2026 00:14:50 GMT</pubDate>
